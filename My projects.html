@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Projects</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="My projects.css">
+
+</head>
+
+<body>
+
+    <!-- Main Projects Section -->
+    <div class="projects-container">
+
+        <h1>My Projects</h1>
+
+        <!-- Slider -->
+        <div class="slider">
+
+            <div class="slider-track" id="sliderTrack">
+
+                <!-- FIRST SLIDE -->
+                <div class="slide">
+
+                    <div class="project-card">
+                        <img src="Dance.jpeg" alt="Self Portrait">
+                        <div class="project-info">
+                            <a href="#">Self Portrait</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <img src="pongal final.png" alt="Ek Kahani">
+                        <div class="project-info">
+                            <a href="#">Ek Kahani</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <img src="Branding.jpeg" alt="Branding and Packaging">
+                        <div class="project-info">
+                            <a href="#">Branding and Packaging</a>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- SECOND SLIDE -->
+                <div class="slide">
+
+                    <div class="project-card">
+                        <img src="NGO final 1.png" alt="Rebranding for a NGO">
+                        <div class="project-info">
+                            <a href="#">Rebranding for a NGO</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <img src="Typo final 3.png" alt="Typography Posts">
+                        <div class="project-info">
+                            <a href="#">Typography Posts</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <img src="Font final 1.png" alt="Creating our own font">
+                        <div class="project-info">
+                            <a href="#">Creating our own font</a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Slider Dots -->
+        <div class="slider-dots">
+
+            <button class="dot active" onclick="changeSlide(0)"></button>
+
+            <button class="dot" onclick="changeSlide(1)"></button>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript for Slider -->
+    <script>
+
+        let currentSlide = 0;
+
+        function changeSlide(slideNumber) {
+
+            currentSlide = slideNumber;
+
+            let track = document.getElementById("sliderTrack");
+
+            track.style.transform =
+                "translateX(-" + (slideNumber * 100) + "%)";
+
+            let dots = document.querySelectorAll(".dot");
+
+            dots.forEach(function(dot, index) {
+
+                dot.classList.remove("active");
+
+                if (index === slideNumber) {
+                    dot.classList.add("active");
+                }
+
+            });
+
+        }
+
+    </script>
+
+</body>
+</html>

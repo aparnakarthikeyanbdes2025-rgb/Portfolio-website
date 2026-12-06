@@ -1,0 +1,82 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f9e6e6; /* Soft blush pink background */
+  color: #222222;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.4;
+  padding: 16px 24px 40px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Top two dark brown boxes */
+.notes-row {
+  display: flex;
+  gap: 28px;
+  align-items: stretch;
+  margin-bottom: 36px;
+}
+
+.note-box {
+  flex: 1;
+  background-color: #3b2824;
+  color: #f5f0ef;
+  padding: 10px 14px;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+}
+
+.notes-row .note-box:last-child {
+  justify-content: center;
+  text-align: center;
+}
+
+/* Ideations heading */
+.ideations-section h1 {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  color: #262222;
+  margin-bottom: 28px;
+}
+
+/* Three sketch images row */
+.gallery-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px;
+  align-items: start;
+}
+
+.sketch-card {
+  margin: 0;
+}
+
+.sketch-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Responsive stacking on smaller screens */
+@media (max-width: 768px) {
+  .notes-row {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .gallery-row {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}

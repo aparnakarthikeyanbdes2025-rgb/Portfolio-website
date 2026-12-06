@@ -1,0 +1,142 @@
+
+/* Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background */
+body {
+    background-color: #f9dddd;
+    font-family: Arial, sans-serif;
+}
+
+/* Main Container */
+.projects-container {
+    width: 100%;
+    min-height: 100vh;
+    padding-top: 100px;
+}
+
+/* Heading */
+.projects-container h1 {
+    text-align: center;
+    font-size: 42px;
+    color: #402525;
+    margin-bottom: 65px;
+}
+
+/* Slider */
+.slider {
+    width: 70%;
+    max-width: 1300px;
+    margin: auto;
+    overflow: hidden;
+}
+
+/* Slider Track */
+.slider-track {
+    display: flex;
+    width: 100%;
+    transition: transform 0.5s ease;
+}
+
+/* Each Slide */
+.slide {
+    min-width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 5%;
+}
+
+/* Project Card */
+.project-card {
+    width: 30%;
+    background-color: white;
+    overflow: hidden;
+}
+
+/* Project Image */
+.project-card img {
+    width: 100%;
+    height: 244px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Project Information */
+.project-info {
+    height: 100px;
+    padding: 27px 32px;
+    background-color: white;
+}
+
+/* Project Link */
+.project-info a {
+    color: blue;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Slider Dots */
+.slider-dots {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-top: 45px;
+}
+
+/* Individual Dots */
+.dot {
+    width: 13px;
+    height: 13px;
+    border: none;
+    border-radius: 50%;
+    background-color: #aa9999;
+    cursor: pointer;
+}
+
+/* Active Dot */
+.dot.active {
+    background-color: #252525;
+}
+
+/* Mobile Screen */
+@media (max-width: 700px) {
+
+    .projects-container {
+        padding-top: 50px;
+    }
+
+    .projects-container h1 {
+        font-size: 30px;
+        margin-bottom: 35px;
+    }
+
+    .slider {
+        width: 90%;
+    }
+
+    .slide {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .project-card {
+        width: 100%;
+    }
+
+    .project-card img {
+        height: 200px;
+    }
+
+    .project-info {
+        height: 75px;
+        padding: 22px;
+    }
+
+    .slider-dots {
+        margin-top: 30px;
+    }
+}

@@ -1,0 +1,100 @@
+
+/* Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background colour */
+body {
+    background-color: #f8d8d8;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Navigation bar */
+.navbar {
+    height: 29px;
+    background-color: #402525;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 16px;
+}
+
+/* Navigation links */
+.links {
+    display: flex;
+    gap: 17px;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Underline Home */
+.links .active {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+/* Social media icons */
+.icons {
+    display: flex;
+    gap: 12px;
+}
+
+.icons a {
+    color: white;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+/* Main section */
+.main {
+    height: calc(100vh - 29px);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding-top: 78px;
+}
+
+/* Portfolio heading */
+.main h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 88px;
+    font-weight: normal;
+    font-style: italic;
+
+    color: #402525;
+    line-height: 1.1;
+}
+
+/* Subtitle section */
+.subtitle {
+    text-align: right;
+    margin-right: 18px;
+    color: #402525;
+}
+
+/* Communication Design */
+.subtitle p {
+    font-family: 'Playfair Display', serif;
+    font-size: 14px;
+    font-style: italic;
+    font-weight: 600;
+}
+
+/* Year */
+.subtitle h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-style: italic;
+    margin-top: 1px;
+}

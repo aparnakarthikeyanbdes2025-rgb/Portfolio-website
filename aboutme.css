@@ -1,0 +1,172 @@
+
+/* Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background */
+body {
+    background-color: #f9dddd;
+    font-family: Arial, sans-serif;
+    color: #402525;
+}
+
+/* Navigation Bar */
+.navbar {
+    height: 87px;
+    width: 100%;
+    background-color: #402525;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Navigation Links */
+.nav-links {
+    width: 65%;
+    display: flex;
+    align-items: center;
+    gap: 42px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 19px;
+}
+
+/* My Projects Dropdown */
+.dropdown {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.dropdown i {
+    color: #201313;
+    font-size: 14px;
+}
+
+/* Main About Section */
+.about-container {
+    display: grid;
+    grid-template-columns: 430px 1fr;
+    gap: 280px;
+
+    padding: 88px 5.6%;
+}
+
+/* Profile Image */
+.image-section img {
+    width: 429px;
+    height: 551px;
+
+    object-fit: cover;
+    display: block;
+}
+
+/* Right Content */
+.content-section {
+    width: 100%;
+    max-width: 680px;
+    padding-top: 96px;
+}
+
+/* Introduction */
+.introduction {
+    width: 100%;
+}
+
+.introduction h1 {
+    font-size: 27px;
+    font-weight: normal;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.introduction p {
+    font-size: 27px;
+    line-height: 29px;
+    margin-bottom: 0;
+}
+
+/* Interests Section */
+.interests {
+    margin-top: 135px;
+    text-align: center;
+}
+
+.interests h2 {
+    font-size: 27px;
+    font-weight: normal;
+}
+
+.interests p {
+    font-size: 27px;
+    line-height: 27px;
+}
+
+/* Mobile Screen */
+@media (max-width: 900px) {
+
+    .navbar {
+        height: 65px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 30px 20px;
+    }
+
+    .image-section {
+        text-align: center;
+    }
+
+    .image-section img {
+        width: 100%;
+        max-width: 429px;
+        height: auto;
+        margin: auto;
+    }
+
+    .content-section {
+        padding-top: 0;
+        margin: auto;
+    }
+
+    .introduction h1 {
+        font-size: 24px;
+    }
+
+    .introduction p {
+        font-size: 17px;
+        line-height: 24px;
+    }
+
+    .interests {
+        margin-top: 45px;
+    }
+
+    .interests h2 {
+        font-size: 23px;
+    }
+
+    .interests p {
+        font-size: 17px;
+        line-height: 23px;
+    }
+}

@@ -1,0 +1,74 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fbe0e0;
+  color: #303030;
+}
+
+.page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 15px 2px 40px;
+}
+
+.intro-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.intro-card {
+  min-height: 120px;
+  padding: 2px 10px;
+  background-color: #402524;
+  color: white;
+  text-align: center;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.ideations {
+  margin-top: 55px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ideations h1 {
+  margin: 0 0 16px;
+  font-size: 58px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.sketch {
+  display: block;
+  width: min(410px, 90vw);
+  height: auto;
+}
+
+/* Responsive layout for mobile screens */
+@media (max-width: 700px) {
+  .intro-cards {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .intro-card {
+    padding: 12px;
+    font-size: 17px;
+  }
+
+  .ideations {
+    margin-top: 35px;
+  }
+
+  .ideations h1 {
+    font-size: 42px;
+  }
+}
